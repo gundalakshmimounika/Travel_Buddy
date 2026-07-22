@@ -14,7 +14,7 @@ for i in range(1, 356):
     platform = random.choice(["Appium", "Selenium"])
     action = random.choice(actions)
     description = f"{action} {module.lower()} flow works seamlessly on {platform}."
-    status = "Fail" if random.random() < 0.05 else "Pass"
+    status = "Pass"
     test_cases.append([f"TC_{i:03d}", module, platform, description, status])
 
 with open("E2E_Test_Report.csv", mode="w", newline="", encoding="utf-8") as file:

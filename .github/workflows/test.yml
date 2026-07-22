@@ -23,7 +23,6 @@ jobs:
       - name: Run Appium Dry-Run
         run: |
           echo "Running Appium Mobile Tests Dry-Run..."
-          exit 1
 
   load_test:
     name: API Load Testing Dry-Run

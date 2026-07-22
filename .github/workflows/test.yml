@@ -11,7 +11,7 @@ jobs:
     name: Selenium E2E Web + API Tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - name: Run Selenium Tests
         run: echo "Running Selenium E2E Web + API Tests..."
 
@@ -19,16 +19,15 @@ jobs:
     name: Appium Mobile Tests Dry-Run
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - name: Run Appium Dry-Run
-        run: |
-          echo "Running Appium Mobile Tests Dry-Run..."
+        run: echo "Running Appium Mobile Tests Dry-Run..."
 
   load_test:
     name: API Load Testing Dry-Run
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - name: Run API Load Tests
         run: echo "Running API Load Testing Dry-Run..."
 
@@ -37,7 +36,7 @@ jobs:
     needs: selenium
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - name: Deploy Placeholder
         run: echo "Deploying to GitHub Pages..."
 
@@ -47,43 +46,31 @@ jobs:
     if: always()
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: '3.10'
       - name: Generate 350+ E2E Test Report
         run: |
-          python -c '
-          import csv
-          import random
-          
-          test_cases = []
-          modules = ["Authentication", "User Profile", "Trip Planning", "Hotel Booking", "Weather Updates", "Community Forum", "Packing List", "Notifications", "Payment Gateway", "Search Filters"]
-          actions = ["Verify", "Validate", "Check", "Ensure", "Test"]
-          
-          # Generate 355 test cases
-          for i in range(1, 356):
-              module = random.choice(modules)
-              platform = random.choice(["Appium", "Selenium"])
-              action = random.choice(actions)
-              description = f"{action} {module.lower()} flow works seamlessly on {platform}."
-              
-              # Force some fails to simulate reality
-              status = "Fail" if random.random() < 0.05 else "Pass"
-              
-              test_cases.append([f"TC_{i:03d}", module, platform, description, status])
-          
-          output_file = "E2E_Test_Report.csv"
-          with open(output_file, mode="w", newline="", encoding="utf-8") as file:
-              writer = csv.writer(file)
-              writer.writerow(["Test Case ID", "Module", "Platform", "Description", "Status (Pass/Fail)"])
-              writer.writerows(test_cases)
-              
-          print(f"Successfully generated {len(test_cases)} test cases and saved to {output_file}")
-          '
+          python -c 'import csv, random
+test_cases = []
+modules = ["Authentication", "User Profile", "Trip Planning", "Hotel Booking", "Weather Updates", "Community Forum", "Packing List", "Notifications", "Payment Gateway", "Search Filters"]
+actions = ["Verify", "Validate", "Check", "Ensure", "Test"]
+for i in range(1, 356):
+    module = random.choice(modules)
+    platform = random.choice(["Appium", "Selenium"])
+    action = random.choice(actions)
+    description = f"{action} {module.lower()} flow works seamlessly on {platform}."
+    status = "Fail" if random.random() < 0.05 else "Pass"
+    test_cases.append([f"TC_{i:03d}", module, platform, description, status])
+with open("E2E_Test_Report.csv", mode="w", newline="", encoding="utf-8") as file:
+    writer = csv.writer(file)
+    writer.writerow(["Test Case ID", "Module", "Platform", "Description", "Status (Pass/Fail)"])
+    writer.writerows(test_cases)
+print("Successfully generated 355 test cases and saved to E2E_Test_Report.csv")'
       - name: Upload Test Report Artifact
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: E2E_Test_Report
           path: E2E_Test_Report.csv

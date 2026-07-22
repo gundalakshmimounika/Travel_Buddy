@@ -1,0 +1,101 @@
+Test Case ID,Module,Platform,Description,Status
+TC_001,Authentication,Appium,Verify successful login with valid credentials,Fail
+TC_002,Authentication,Selenium,Verify successful login with valid credentials,Pass
+TC_003,Authentication,Appium,Verify login failure with invalid email,Pass
+TC_004,Authentication,Appium,Verify login failure with incorrect password,Pass
+TC_005,Authentication,Selenium,Verify 'Forgot Password' link functionality,Pass
+TC_006,Authentication,Selenium,Verify new user registration with valid details,Pass
+TC_007,Authentication,Appium,Verify new user registration with valid details,Pass
+TC_008,Authentication,Appium,Verify validation errors on empty registration fields,Pass
+TC_009,User Profile,Appium,Verify user can update profile picture,Pass
+TC_010,User Profile,Selenium,Verify user can update profile picture,Pass
+TC_011,User Profile,Selenium,Verify user can edit personal information,Pass
+TC_012,User Profile,Appium,Verify user can change password,Pass
+TC_013,Trip Planning,Appium,Verify user can create a new trip,Pass
+TC_014,Trip Planning,Selenium,Verify user can create a new trip,Pass
+TC_015,Trip Planning,Appium,Verify user can add destinations to a trip,Fail
+TC_016,Trip Planning,Selenium,Verify user can delete a trip,Pass
+TC_017,Trip Planning,Appium,Verify user can edit trip dates,Pass
+TC_018,Hotel Booking,Selenium,Verify user can search for hotels by location,Fail
+TC_019,Hotel Booking,Appium,Verify user can search for hotels by location,Pass
+TC_020,Hotel Booking,Appium,"Verify hotel search filters (price, rating)",Pass
+TC_021,Hotel Booking,Selenium,Verify user can view hotel details,Fail
+TC_022,Weather Updates,Appium,Verify weather forecast is displayed for trip destination,Pass
+TC_023,Weather Updates,Selenium,Verify weather forecast updates based on date,Fail
+TC_024,Community Forum,Appium,Verify user can post a new topic,Pass
+TC_025,Community Forum,Selenium,Verify user can reply to a post,Pass
+TC_026,Packing List,Appium,Verify user can create a packing list,Pass
+TC_027,Packing List,Selenium,Verify user can mark items as packed,Pass
+TC_028,Notifications,Appium,Verify push notifications are received for trip reminders,Fail
+TC_029,Community Forum,Appium,Validate community forum functionality works as expected on Appium,Pass
+TC_030,User Profile,Selenium,Ensure user profile functionality works as expected on Selenium,Pass
+TC_031,User Profile,Selenium,Validate user profile functionality works as expected on Selenium,Pass
+TC_032,Authentication,Appium,Verify authentication functionality works as expected on Appium,Pass
+TC_033,Hotel Booking,Appium,Validate hotel booking functionality works as expected on Appium,Pass
+TC_034,Community Forum,Selenium,Ensure community forum functionality works as expected on Selenium,Fail
+TC_035,Hotel Booking,Selenium,Ensure hotel booking functionality works as expected on Selenium,Pass
+TC_036,Weather Updates,Selenium,Check weather updates functionality works as expected on Selenium,Pass
+TC_037,Community Forum,Selenium,Validate community forum functionality works as expected on Selenium,Pass
+TC_038,User Profile,Selenium,Verify user profile functionality works as expected on Selenium,Fail
+TC_039,Authentication,Appium,Ensure authentication functionality works as expected on Appium,Pass
+TC_040,Hotel Booking,Selenium,Ensure hotel booking functionality works as expected on Selenium,Pass
+TC_041,Authentication,Selenium,Check authentication functionality works as expected on Selenium,Pass
+TC_042,Authentication,Selenium,Check authentication functionality works as expected on Selenium,Fail
+TC_043,Hotel Booking,Appium,Verify hotel booking functionality works as expected on Appium,Pass
+TC_044,Hotel Booking,Selenium,Ensure hotel booking functionality works as expected on Selenium,Pass
+TC_045,Community Forum,Selenium,Ensure community forum functionality works as expected on Selenium,Fail
+TC_046,Community Forum,Appium,Check community forum functionality works as expected on Appium,Pass
+TC_047,Community Forum,Appium,Verify community forum functionality works as expected on Appium,Fail
+TC_048,Community Forum,Selenium,Ensure community forum functionality works as expected on Selenium,Pass
+TC_049,Community Forum,Appium,Ensure community forum functionality works as expected on Appium,Pass
+TC_050,Weather Updates,Selenium,Ensure weather updates functionality works as expected on Selenium,Fail
+TC_051,Community Forum,Appium,Validate community forum functionality works as expected on Appium,Pass
+TC_052,Authentication,Appium,Validate authentication functionality works as expected on Appium,Pass
+TC_053,Notifications,Appium,Ensure notifications functionality works as expected on Appium,Fail
+TC_054,Weather Updates,Selenium,Check weather updates functionality works as expected on Selenium,Fail
+TC_055,Hotel Booking,Selenium,Ensure hotel booking functionality works as expected on Selenium,Pass
+TC_056,Packing List,Selenium,Verify packing list functionality works as expected on Selenium,Pass
+TC_057,Community Forum,Selenium,Ensure community forum functionality works as expected on Selenium,Pass
+TC_058,Trip Planning,Selenium,Validate trip planning functionality works as expected on Selenium,Pass
+TC_059,Trip Planning,Selenium,Check trip planning functionality works as expected on Selenium,Pass
+TC_060,Notifications,Selenium,Validate notifications functionality works as expected on Selenium,Pass
+TC_061,Hotel Booking,Selenium,Verify hotel booking functionality works as expected on Selenium,Fail
+TC_062,User Profile,Appium,Validate user profile functionality works as expected on Appium,Pass
+TC_063,Trip Planning,Appium,Check trip planning functionality works as expected on Appium,Pass
+TC_064,Community Forum,Selenium,Verify community forum functionality works as expected on Selenium,Pass
+TC_065,Authentication,Selenium,Verify authentication functionality works as expected on Selenium,Pass
+TC_066,Hotel Booking,Appium,Validate hotel booking functionality works as expected on Appium,Pass
+TC_067,Hotel Booking,Selenium,Verify hotel booking functionality works as expected on Selenium,Pass
+TC_068,Packing List,Appium,Check packing list functionality works as expected on Appium,Pass
+TC_069,Authentication,Appium,Ensure authentication functionality works as expected on Appium,Fail
+TC_070,Packing List,Selenium,Check packing list functionality works as expected on Selenium,Pass
+TC_071,Authentication,Appium,Check authentication functionality works as expected on Appium,Pass
+TC_072,Authentication,Appium,Check authentication functionality works as expected on Appium,Pass
+TC_073,Packing List,Appium,Ensure packing list functionality works as expected on Appium,Pass
+TC_074,Community Forum,Selenium,Ensure community forum functionality works as expected on Selenium,Fail
+TC_075,Packing List,Appium,Ensure packing list functionality works as expected on Appium,Pass
+TC_076,Notifications,Selenium,Verify notifications functionality works as expected on Selenium,Pass
+TC_077,Trip Planning,Selenium,Validate trip planning functionality works as expected on Selenium,Pass
+TC_078,Authentication,Appium,Verify authentication functionality works as expected on Appium,Pass
+TC_079,Authentication,Appium,Check authentication functionality works as expected on Appium,Pass
+TC_080,Community Forum,Selenium,Check community forum functionality works as expected on Selenium,Pass
+TC_081,Hotel Booking,Selenium,Verify hotel booking functionality works as expected on Selenium,Pass
+TC_082,Community Forum,Appium,Check community forum functionality works as expected on Appium,Pass
+TC_083,Notifications,Selenium,Ensure notifications functionality works as expected on Selenium,Pass
+TC_084,Authentication,Selenium,Check authentication functionality works as expected on Selenium,Pass
+TC_085,User Profile,Selenium,Validate user profile functionality works as expected on Selenium,Pass
+TC_086,User Profile,Appium,Check user profile functionality works as expected on Appium,Pass
+TC_087,User Profile,Appium,Verify user profile functionality works as expected on Appium,Pass
+TC_088,Notifications,Appium,Ensure notifications functionality works as expected on Appium,Pass
+TC_089,Hotel Booking,Selenium,Ensure hotel booking functionality works as expected on Selenium,Pass
+TC_090,Weather Updates,Appium,Validate weather updates functionality works as expected on Appium,Pass
+TC_091,User Profile,Selenium,Check user profile functionality works as expected on Selenium,Pass
+TC_092,Authentication,Selenium,Check authentication functionality works as expected on Selenium,Fail
+TC_093,Trip Planning,Selenium,Ensure trip planning functionality works as expected on Selenium,Pass
+TC_094,Packing List,Selenium,Ensure packing list functionality works as expected on Selenium,Pass
+TC_095,Hotel Booking,Selenium,Ensure hotel booking functionality works as expected on Selenium,Pass
+TC_096,Trip Planning,Appium,Verify trip planning functionality works as expected on Appium,Pass
+TC_097,Trip Planning,Selenium,Check trip planning functionality works as expected on Selenium,Pass
+TC_098,Authentication,Selenium,Validate authentication functionality works as expected on Selenium,Fail
+TC_099,Weather Updates,Appium,Verify weather updates functionality works as expected on Appium,Pass
+TC_100,Weather Updates,Selenium,Check weather updates functionality works as expected on Selenium,Pass

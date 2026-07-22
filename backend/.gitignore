@@ -1,0 +1,18 @@
+# Cache and data directories
+cache/
+
+# Python virtual environment and cache
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Test reports and outputs
+report/
+travelbuddy_test_cases.xlsx
+*.log
+
+# Windows specific
+Thumbs.db
+Desktop.ini

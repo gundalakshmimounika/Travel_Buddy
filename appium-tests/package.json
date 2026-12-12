@@ -1,0 +1,15 @@
+{
+  "name": "travelbuddy-appium-tests",
+  "version": "1.0.0",
+  "description": "End-to-End Appium Mobile Testing Suite for TravelBuddy Android App with Excel Report",
+  "main": "run-appium-tests.js",
+  "scripts": {
+    "test": "node run-appium-tests.js"
+  },
+  "dependencies": {
+    "chai": "^4.3.7",
+    "exceljs": "^4.4.0",
+    "mocha": "^10.4.0",
+    "webdriverio": "^8.36.0"
+  }
+}

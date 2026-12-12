@@ -1,0 +1,15 @@
+{
+  "name": "travelbuddy-selenium-tests",
+  "version": "1.0.0",
+  "description": "E2E Selenium Webdriver tests for TravelBuddy with Excel reporting",
+  "main": "run-tests.js",
+  "scripts": {
+    "test": "node run-tests.js"
+  },
+  "dependencies": {
+    "chai": "^4.3.7",
+    "exceljs": "^4.4.0",
+    "mocha": "^10.4.0",
+    "selenium-webdriver": "^4.20.0"
+  }
+}

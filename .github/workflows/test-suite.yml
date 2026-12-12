@@ -1,4 +1,4 @@
-name: TravelBuddy 400 Test Cases & E2E Report
+name: TravelBuddy Complete Test Suite (Selenium + Appium + 400 Load Tests)
 
 on:
   push:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  generate-and-verify-tests:
+  selenium-and-load-tests:
     runs-on: ubuntu-latest
 
     steps:
@@ -20,7 +20,15 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Install testing dependencies
+      - name: Install Selenium Test Dependencies
+        working-directory: ./selenium-tests
+        run: npm install
+
+      - name: Install Appium Test Dependencies
+        working-directory: ./appium-tests
+        run: npm install
+
+      - name: Install Load Test Report Dependencies
         working-directory: ./testing
         run: npm install
 
@@ -28,8 +36,10 @@ jobs:
         working-directory: ./testing
         run: npm run generate-report
 
-      - name: Upload 400 Test Cases Excel Report Artifact
+      - name: Upload All Test Reports (Selenium + Appium + 400 Load Tests)
         uses: actions/upload-artifact@v4
         with:
-          name: TravelBuddy-400-Test-Cases-Report
-          path: testing/reports/TravelBuddy_400_Test_Cases_Report.xlsx
+          name: TravelBuddy-All-Test-Reports
+          path: |
+            selenium-tests/reports/test-report.xlsx
+            testing/reports/TravelBuddy_400_Test_Cases_Report.xlsx

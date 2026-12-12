@@ -1,0 +1,11 @@
+{
+  "name": "travelbuddy-ci-tests",
+  "version": "1.0.0",
+  "description": "TravelBuddy 400 Test Cases & Excel Report Generator for GitHub Actions",
+  "scripts": {
+    "generate-report": "node generate_400_test_cases.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
